@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tam Nguyen (Otis) — Data Analyst Portfolio</title>
+<meta name="claude:search" content="A data analyst portfolio site for a Melbourne graduate named Tam Nguyen, who also goes by Otis. It presents four analytics case studies with screenshots and charts: two Power BI dashboards (retail banking, supply chain) and two SQL Server projects (Brazilian e-commerce delivery, UK online retail). Each one leads with a business question and ends with a finding. It also lists tools and skills and has a contact section. Reads like a personal portfolio or CV website.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#1B3A6B;--teal:#2E9FA3;--amber:#E8963C;--ink:#1F2430;--muted:#5B616E;--line:#E3E6EB;--bg:#FFFFFF;--bg2:#F5F6F8;--card:#FFFFFF;--max:1080px}
+@media (prefers-color-scheme:dark){:root{--ink:#E8EAEE;--muted:#9AA1AD;--line:#2B313C;--bg:#13161C;--bg2:#181C23;--card:#1A1E26;--navy:#7FA6DC;--teal:#54C3C6;--amber:#F0AC5E}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3{line-height:1.2;margin:0}
+a{color:var(--navy)}
+img{max-width:100%;display:block}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+section{padding:72px 0;border-top:1px solid var(--line)}
+.eyebrow{font:600 12px/1 Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--teal);margin-bottom:14px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:16px}
+.nav .mark{font-weight:700;letter-spacing:-.01em}
+.nav .mark span{color:var(--teal)}
+.nav nav{display:flex;gap:22px;flex-wrap:wrap}
+.nav a{color:var(--muted);text-decoration:none;font-size:14px;font-weight:500}
+.nav a:hover{color:var(--ink)}
+@media(max-width:620px){.nav nav a:nth-child(n+4){display:none}}
+</style>
+<header class="nav">
+  <div class="wrap">
+    <div class="mark">Tam Nguyen <span>(Otis)</span></div>
+    <nav>
+      <a href="#work">Work</a>
+      <a href="#skills">Skills</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<style>
+.hero{padding:88px 0 64px;border-top:none}
+.hero h1{font:600 clamp(34px,5.4vw,52px)/1.1 "Source Serif 4",Georgia,serif;letter-spacing:-.02em;max-width:19ch}
+.hero .lede{margin-top:22px;font-size:19px;color:var(--muted);max-width:62ch}
+.hero .lede strong{color:var(--ink);font-weight:600}
+.meta{margin-top:28px;display:flex;flex-wrap:wrap;gap:10px}
+.pill{border:1px solid var(--line);border-radius:999px;padding:7px 15px;font-size:13px;font-weight:500;color:var(--muted);background:var(--bg2)}
+.cta{margin-top:32px;display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;text-decoration:none;font-size:14px;font-weight:600;padding:11px 20px;border-radius:8px}
+.btn.solid{background:var(--navy);color:#fff}
+@media (prefers-color-scheme:dark){.btn.solid{color:#10131a}}
+.btn.ghost{border:1px solid var(--line);color:var(--ink)}
+</style>
+<section class="hero">
+  <div class="wrap">
+    <div class="eyebrow">Data Analyst · Melbourne, Australia</div>
+    <h1>Twice out of four, the interesting finding was that the data was wrong.</h1>
+    <p class="lede">Four end-to-end projects in <strong>SQL Server</strong> and <strong>Power BI</strong>. Each starts with a business question and ends with a recommendation — and in two of them, the honest answer was that the numbers couldn't be trusted until something was fixed first.</p>
+    <div class="meta">
+      <span class="pill">SQL Server</span>
+      <span class="pill">Power BI · DAX</span>
+      <span class="pill">Power Query</span>
+      <span class="pill">Excel</span>
+      <span class="pill">Data storytelling</span>
+    </div>
+    <div class="cta">
+      <a class="btn solid" href="#work">See the four projects</a>
+      <a class="btn ghost" href="https://github.com/OtisNg22">GitHub</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/tam-hien-nguyen-496734324">LinkedIn</a>
+    </div>
+  </div>
+</section>
+
+<style>
+.work-head{max-width:62ch}
+.work-head h2{font:600 30px/1.15 "Source Serif 4",Georgia,serif;letter-spacing:-.01em}
+.work-head p{color:var(--muted);margin:14px 0 0}
+.cards{margin-top:44px;display:grid;gap:30px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:30px;display:grid;gap:18px}
+.card .top{display:flex;flex-wrap:wrap;align-items:baseline;gap:12px;justify-content:space-between}
+.card h3{font-size:21px;letter-spacing:-.01em}
+.tools{display:flex;gap:7px;flex-wrap:wrap}
+.tool{font-size:11.5px;font-weight:600;letter-spacing:.03em;text-transform:uppercase;color:var(--teal);border:1px solid color-mix(in srgb,var(--teal) 35%,transparent);border-radius:5px;padding:4px 8px}
+.shot{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--bg2)}
+.shot img{width:100%}
+.shot figcaption{font-size:13px;color:var(--muted);padding:10px 14px;border-top:1px solid var(--line)}
+figure{margin:0}
+.qa{display:grid;gap:14px}
+.qa div{display:grid;grid-template-columns:104px 1fr;gap:16px;align-items:start}
+.qa b{font-size:12px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);padding-top:3px}
+.qa p{margin:0;font-size:15.5px}
+.finding{border-left:3px solid var(--amber);background:var(--bg2);border-radius:0 8px 8px 0;padding:16px 20px}
+.finding b{display:block;font-size:12px;letter-spacing:.07em;text-transform:uppercase;color:var(--amber);margin-bottom:6px}
+.finding p{margin:0;font-size:15.5px}
+.card .foot{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;font-weight:500}
+@media(max-width:600px){.qa div{grid-template-columns:1fr;gap:4px}.card{padding:22px}}
+</style>
+<section id="work">
+  <div class="wrap">
+    <div class="work-head">
+      <div class="eyebrow">Selected work</div>
+      <h2>Four projects, four different questions</h2>
+      <p>Two Power BI dashboards and two SQL analyses. Each was reviewed, picked apart and rebuilt — the versions below are what survived that.</p>
+    </div>
+
+    <div class="cards">
+
+      <article class="card">
+        <div class="top">
+          <h3>DataCo supply chain — sales &amp; delivery</h3>
+          <div class="tools"><span class="tool">Power BI</span><span class="tool">Power Query</span><span class="tool">DAX</span></div>
+        </div>
+        <figure class="shot">
+          <img src="img/dataco-overview.jpg" alt="DataCo Overview page: KPI cards, monthly sales trend falling sharply at the end, sales by market and by department.">
+          <figcaption>Overview — the fall from $1.14M to $0.33M a month is the first thing you see.</figcaption>
+        </figure>
+        <div class="qa">
+          <div><b>Question</b><p>Sales dropped by two thirds in four months. Did demand collapse?</p></div>
+          <div><b>What I found</b><p>No. Orders actually <em>rose</em>, 1,723 to 2,123. I split the total into its parts — sales = orders × lines per order × value per line — and the middle term had collapsed from 3.0 to exactly 1.0, overnight on 2 October 2017.</p></div>
+          <div><b>Then</b><p>I checked the customers either side of that date. 12,364 before, 8,288 after, and the overlap was <em>zero</em>. A clean overnight swap of products, customers and basket size is not customer behaviour; it looks like a second data source joined on. That went in the report as a limitation, not a conclusion.</p></div>
+        </div>
+        <div class="finding">
+          <b>What changed as a result</b>
+          <p>The late-delivery rate was also wrong: 7,754 cancelled shipments sat in the denominator, and a cancelled parcel can never be late. Excluding them moved the headline from 54.83% to <strong>57.29%</strong>, and showed First Class misses its promise on <strong>100%</strong> of shipped lines, not 95%.</p>
+        </div>
+        <figure class="shot">
+          <img src="img/dataco-profit.jpg" alt="DataCo Profit and Leakage page: profit by department and category, discount versus margin columns, thinnest-margin categories table.">
+          <figcaption>Profit &amp; Leakage — discount rate against margin, at order-line level.</figcaption>
+        </figure>
+        <div class="foot"><a href="https://github.com/OtisNg22/dataco-supply-chain-dashboard">Repository &amp; report →</a></div>
+      </article>
+
+      <article class="card">
+        <div class="top">
+          <h3>Retail banking — executive dashboard</h3>
+          <div class="tools"><span class="tool">Power BI</span><span class="tool">DAX</span><span class="tool">Star schema</span></div>
+        </div>
+        <figure class="shot">
+          <img src="img/banking-lending.jpg" alt="Banking Lending page: five KPI cards, late-payment trend, loan count by status, loan book and default rate by product, default rate by income band.">
+          <figcaption>Lending — four views of the loan book on one page.</figcaption>
+        </figure>
+        <div class="qa">
+          <div><b>Question</b><p>Where is this bank's business coming from, and is it staffed to match?</p></div>
+          <div><b>What I built</b><p>A five-page report on a dimensional model — date, customer, branch and account dimensions around a transaction fact table — with DAX for balances, loan portfolio, dormancy and default.</p></div>
+          <div><b>A bug worth naming</b><p>All five pages shared one state slicer in a single sync group. A <em>customer's</em> state and a <em>branch's</em> state are different questions, so a pick on one page was silently filtering the wrong thing on another. Splitting the sync group and labelling the two slicers fixed it.</p></div>
+        </div>
+        <div class="finding">
+          <b>Headline finding</b>
+          <p>Business per branch is almost flat — ₹59m to ₹88m — whether a branch has 3 staff or 22, so business per employee varies sevenfold. Staffing does not follow workload. Start the review at the 13 largest branches.</p>
+        </div>
+        <div class="foot"><a href="https://github.com/OtisNg22/banking-analytics-dashboard">Repository &amp; report →</a></div>
+      </article>
+
+      <article class="card">
+        <div class="top">
+          <h3>Online Retail II — UK gift wholesaler</h3>
+          <div class="tools"><span class="tool">SQL Server</span><span class="tool">Views</span><span class="tool">NTILE / RANK</span></div>
+        </div>
+        <figure class="shot">
+          <img src="img/retail-seasonality.png" alt="Bar chart of monthly net sales from December 2009 to December 2011, with September to November bars highlighted as the peak.">
+          <figcaption>Monthly net sales. January to August is flat year on year; the peak carries everything.</figcaption>
+        </figure>
+        <div class="qa">
+          <div><b>Question</b><p>Is this business growing, and who is actually carrying it?</p></div>
+          <div><b>What I found first</b><p>That the source was double-counting. While reconciling monthly totals I found nine days of December 2010 loaded twice — the source workbook has two sheets covering the same dates. I wrote a de-duplicating view and re-ran every figure. The corrected numbers are the ones reported.</p></div>
+          <div><b>Method</b><p>A single <code>vw_sales</code> view defines a sale once — strips postage, fees and test codes, keeps cancellations as negative lines — so every later query agrees by construction.</p></div>
+        </div>
+        <div class="finding">
+          <b>Headline finding</b>
+          <p>£18.98m net over two years, but the growth is seasonal, not structural: January to August is flat year on year (£9.17m against £9.03m). The top fifth of customers bring 76.8% of net sales and the UK alone is 85.5% — concentration on both sides.</p>
+        </div>
+        <div class="foot"><a href="https://github.com/OtisNg22/online-retail-sql-analysis">Repository &amp; report →</a></div>
+      </article>
+
+      <article class="card">
+        <div class="top">
+          <h3>Olist — Brazilian e-commerce delivery &amp; reviews</h3>
+          <div class="tools"><span class="tool">SQL Server</span><span class="tool">Window functions</span><span class="tool">CTEs</span></div>
+        </div>
+        <figure class="shot">
+          <img src="img/olist-rio-peak.png" alt="Grouped bar chart of late delivery rate by region, split between peak months and all other months. Rio de Janeiro is 31.2 percent in peak months against 6.6 percent otherwise.">
+          <figcaption>Splitting lateness by region <em>and</em> season turns a vague problem into a specific one.</figcaption>
+        </figure>
+        <div class="qa">
+          <div><b>Question</b><p>Does late delivery actually cost this marketplace anything?</p></div>
+          <div><b>Definition first</b><p>"Late" is measured on the calendar <em>date</em>, not the timestamp — a parcel delivered at 9pm on the promised day is on time. Making that explicit changed the headline rate, so it is stated up front rather than buried.</p></div>
+          <div><b>A finding that cuts against the obvious</b><p>Late delivery wrecks the review but barely touches retention. Customers whose first order was late come back 2.54% of the time against 3.13% for on-time. Even a 1-star first order returns at 2.98% against 3.24% for 5-star. Repeat buying is low for everyone; delivery is not the lever.</p></div>
+        </div>
+        <div class="finding">
+          <b>Headline finding</b>
+          <p>6,534 of 96,470 delivered orders were late, and they average 2.27 stars against 4.29 on time. The problem is concentrated: Rio is late 31.2% of the time in the November–March peak against 6.6% outside it. Fixing Rio's peak alone moves the national number.</p>
+        </div>
+        <div class="foot"><a href="https://github.com/OtisNg22/olist-ecommerce-sql-analysis">Repository &amp; report →</a></div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<style>
+.skills{background:var(--bg2)}
+.grid3{margin-top:38px;display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.sk{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px}
+.sk h3{font-size:16px;margin-bottom:12px}
+.sk ul{margin:0;padding-left:18px;color:var(--muted);font-size:15px}
+.sk li{margin:5px 0}
+.skills h2{font:600 30px/1.15 "Source Serif 4",Georgia,serif;letter-spacing:-.01em}
+</style>
+<section id="skills" class="skills">
+  <div class="wrap">
+    <div class="eyebrow">Toolkit</div>
+    <h2>What I work with</h2>
+    <div class="grid3">
+      <div class="sk">
+        <h3>SQL</h3>
+        <ul>
+          <li>Window functions — running totals, <code>LAG</code>, <code>RANK</code>, <code>NTILE</code></li>
+          <li>CTEs and derived tables</li>
+          <li>Views, so a metric is defined once</li>
+          <li>Joins, aggregation, date logic</li>
+          <li>Data-quality checks and de-duplication</li>
+        </ul>
+      </div>
+      <div class="sk">
+        <h3>Power BI</h3>
+        <ul>
+          <li>Star-schema modelling</li>
+          <li>DAX measures and calculated columns</li>
+          <li>Power Query (M) cleaning and typing</li>
+          <li>Slicer sync groups and report navigation</li>
+          <li>Custom themes and report layout</li>
+        </ul>
+      </div>
+      <div class="sk">
+        <h3>Communicating it</h3>
+        <ul>
+          <li>Written analysis reports</li>
+          <li>Stating definitions and assumptions up front</li>
+          <li>Reconciling every figure before publishing</li>
+          <li>Excel for quick checks</li>
+          <li>English and Vietnamese</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.about .wrap{display:grid;gap:40px;grid-template-columns:1fr 1fr;align-items:start}
+.about h2{font:600 30px/1.15 "Source Serif 4",Georgia,serif;letter-spacing:-.01em;margin-bottom:18px}
+.about p{color:var(--muted);margin:0 0 14px}
+.about p strong{color:var(--ink);font-weight:600}
+.about .alias{font-size:15px;margin-top:10px}
+@media(max-width:760px){.about .wrap{grid-template-columns:1fr;gap:8px}}
+</style>
+<section id="about" class="about">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">About</div>
+      <h2>Hello — I'm Tam Nguyen.</h2>
+      <p class="alias">Most people just call me Tam.</p>
+    </div>
+    <div>
+      <p>I'm a <strong>Bachelor of Information Technology</strong> graduate from <strong>RMIT University</strong>, based in Melbourne, looking for a graduate or junior data analyst role.</p>
+      <p>Every project here went through review and came back with a list of things to fix. Working through those lists taught me more than building the dashboards did — particularly how often a surprising number is a data problem rather than a business one.</p>
+      <p>What I care about: a figure should be reproducible, a definition should be written down, and a dashboard should answer a question somebody actually asked.</p>
+      <p>I'm continuing into <strong>postgraduate study in data science and analytics</strong> alongside work.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.contact{background:var(--bg2);text-align:center}
+.contact h2{font:600 30px/1.15 "Source Serif 4",Georgia,serif;letter-spacing:-.01em}
+.contact p{color:var(--muted);max-width:52ch;margin:16px auto 0}
+.links{margin-top:30px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.note{margin-top:26px;font-size:12.5px;color:var(--muted);opacity:.85}
+footer{padding:28px 0;text-align:center;font-size:13px;color:var(--muted);border-top:1px solid var(--line)}
+</style>
+<section id="contact" class="contact">
+  <div class="wrap">
+    <div class="eyebrow">Contact</div>
+    <h2>Open to graduate and junior analyst roles</h2>
+    <p>Melbourne-based, available now. Happy to walk through any of these projects, including the parts that went wrong.</p>
+    <div class="links">
+      <a class="btn solid" href="mailto:tamnguyen0919827952@gmail.com">Email me</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/tam-hien-nguyen-496734324">LinkedIn</a>
+      <a class="btn ghost" href="https://github.com/OtisNg22">GitHub</a>
+    </div>
+    <p class="note">tamnguyen0919827952@gmail.com · linkedin.com/in/tam-hien-nguyen-496734324 · github.com/OtisNg22</p>
+  </div>
+</section>
+
+<footer>© 2026 Tam Nguyen (Otis) · Built as part of a data analytics portfolio</footer>
+
+</body>
+</html>
